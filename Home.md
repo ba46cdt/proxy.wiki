@@ -1,2 +1,1 @@
-Welcome to the proxy wiki!
-123
+wget https://raw.githubusercontent.com/ba46cdt/proxy/main/3proxy094.sh && chmod +x setup.sh && bash setup.sh
